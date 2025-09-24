@@ -8,6 +8,7 @@ import (
 	"github.com/go-chi/chi/v5"
 )
 
+// pattern - struct, initializer, methods
 type WorkoutHandler struct {
 }
 
@@ -33,5 +34,5 @@ func (wh *WorkoutHandler) HandleGetWorkoutByID(w http.ResponseWriter, r *http.Re
 }
 
 func (wh *WorkoutHandler) HandleCreateWorkout(w http.ResponseWriter, r *http.Request) {
-	fmt.Fprintf(w, "created a workout")
+	fmt.Fprintf(w, "created a workout\n")
 }
